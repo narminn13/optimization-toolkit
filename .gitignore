@@ -1,0 +1,7 @@
+
+*.exe
+*.o
+optimization
+optimization_tests
+.vscode/
+.idea/
